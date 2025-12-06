@@ -1,1 +1,1 @@
-Mastering DevOps: From Fundamentals to Advanced Practices
+Mastering DevOps: From Fundamentals to Advanced Practices.
